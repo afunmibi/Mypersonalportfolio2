@@ -1,0 +1,117 @@
+{{-- resources/views/portfolio.blade.php --}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Felix Adewale | Portfolio</title>
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    @vite('resources/css/app.css')
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md fixed top-0 w-full z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-600">Felix Adewale</h1>
+            <ul class="hidden md:flex space-x-6 font-medium">
+                <li><a href="#about" class="hover:text-blue-600">About</a></li>
+                <li><a href="#skills" class="hover:text-blue-600">Skills</a></li>
+                <li><a href="#projects" class="hover:text-blue-600">Projects</a></li>
+                <li><a href="#experience" class="hover:text-blue-600">Experience</a></li>
+                <li><a href="#contact" class="hover:text-blue-600">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="h-screen flex flex-col justify-center items-center text-center px-4" id="hero">
+        <h2 class="text-4xl md:text-6xl font-extrabold mb-4">Hi, I'm Felix 👋</h2>
+        <p class="text-lg md:text-2xl max-w-2xl mb-6">Web & Software Developer | Experienced in PHP, MySQL, Laravel, TailwindCSS, Bootstrap, and React.</p>
+        <a href="#projects" class="px-6 py-3 bg-blue-600 text-white rounded-xl shadow-md hover:bg-blue-700 transition">View My Work</a>
+    </section>
+
+    <!-- About -->
+    <section class="py-20 bg-gray-100" id="about">
+        <div class="max-w-5xl mx-auto text-center px-4">
+            <h3 class="text-3xl font-bold mb-6">About Me</h3>
+            <p class="text-lg leading-relaxed">I am a passionate Web and Software Developer with a strong background in building web applications for healthcare, education, and business operations. Currently advancing in Laravel and TailwindCSS to deliver modern, scalable solutions.</p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="py-20" id="skills">
+        <div class="max-w-5xl mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-10">Tech Stack</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="p-6 bg-white rounded-2xl shadow">PHP</div>
+                <div class="p-6 bg-white rounded-2xl shadow">Laravel</div>
+                <div class="p-6 bg-white rounded-2xl shadow">MySQL</div>
+                <div class="p-6 bg-white rounded-2xl shadow">TailwindCSS</div>
+                <div class="p-6 bg-white rounded-2xl shadow">Bootstrap</div>
+                <div class="p-6 bg-white rounded-2xl shadow">React</div>
+                <div class="p-6 bg-white rounded-2xl shadow">jQuery</div>
+                <div class="p-6 bg-white rounded-2xl shadow">Git & GitHub</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="py-20 bg-gray-100" id="projects">
+        <div class="max-w-6xl mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-10">Projects</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl shadow p-6">
+                    <h4 class="text-xl font-semibold mb-2">HMO Portal</h4>
+                    <p class="text-gray-600">Built a healthcare management portal for issuing PA codes, vetting bills, and enrollee management.</p>
+                </div>
+                <div class="bg-white rounded-2xl shadow p-6">
+                    <h4 class="text-xl font-semibold mb-2">School Management System</h4>
+                    <p class="text-gray-600">Multi-step registration, role-based dashboards, result management, and PDF generation.</p>
+                </div>
+                <div class="bg-white rounded-2xl shadow p-6">
+                    <h4 class="text-xl font-semibold mb-2">Supermarket Sales Web App</h4>
+                    <p class="text-gray-600">Daily sales summary, cashier tracking, PDF/Excel export, and reporting features.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="py-20" id="experience">
+        <div class="max-w-5xl mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-10">Experience</h3>
+            <ul class="space-y-6">
+                <li class="bg-white p-6 rounded-2xl shadow">
+                    <h4 class="font-semibold text-xl">Business Development Executive | Nonsuch Medicare Limited</h4>
+                    <p class="text-gray-600">Feb 2024 – Present | Managing branch operations, building and maintaining healthcare portal systems.</p>
+                </li>
+                <li class="bg-white p-6 rounded-2xl shadow">
+                    <h4 class="font-semibold text-xl">Senior IT / Branch Head | Maayoit Healthcare Limited</h4>
+                    <p class="text-gray-600">Oversaw IT systems, healthcare operations, and led digital transformation initiatives.</p>
+                </li>
+                <li class="bg-white p-6 rounded-2xl shadow">
+                    <h4 class="font-semibold text-xl">Intern Instructor | Tedprime Hub Support Initiatives</h4>
+                    <p class="text-gray-600">Taught HTML, CSS, JavaScript, Git & GitHub, mentoring students in web development.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="py-20 bg-gray-100" id="contact">
+        <div class="max-w-4xl mx-auto text-center px-4">
+            <h3 class="text-3xl font-bold mb-6">Contact Me</h3>
+            <p class="mb-6">Interested in working together or hiring me? Reach out below 👇</p>
+            <a href="mailto:afunmibi@gmail.com" class="px-6 py-3 bg-blue-600 text-white rounded-xl shadow-md hover:bg-blue-700 transition">Email Me</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-6 mt-10 text-center text-gray-600">
+        <p>© 2025 Felix Adewale. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
